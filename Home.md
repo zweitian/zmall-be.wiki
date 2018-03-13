@@ -11,7 +11,7 @@ zmall-be后端接口wiki文档，每个接口主要格式如下
 
 success
 ```
-// status为0表示请求接口操作成功
+// status为0表示接口请求操作成功
 {
   "status": 0,
   "msg" : "succeess msg"
@@ -20,7 +20,7 @@ success
 ```
 fail
 ```
-// status为1表示请求接口操作失败，只有status信息与msg信息
+// status为1表示接口请求操作失败，只有status信息与msg信息
 {
   "status": 1,
   "msg": "error msg"
